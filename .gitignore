@@ -1,0 +1,22 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project files
+compile_commands.json
+.cache/
+
+# Image outputs (optional but often ignored)
+*.ppm
+image.ppm
+image_metal.ppm
+
+# macOS files
+.DS_Store
