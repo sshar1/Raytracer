@@ -1,0 +1,3 @@
+/Users/sami/Code/RaytracingOneWeekend copy/cmake-build-metal/CMakeFiles/RaytracingOneWeekend.dir
+/Users/sami/Code/RaytracingOneWeekend copy/cmake-build-metal/CMakeFiles/edit_cache.dir
+/Users/sami/Code/RaytracingOneWeekend copy/cmake-build-metal/CMakeFiles/rebuild_cache.dir

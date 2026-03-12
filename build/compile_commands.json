@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/sami/Code/RaytracingOneWeekend copy/build",
+  "command": "/usr/bin/c++  -I\"/Users/sami/Code/RaytracingOneWeekend copy\" -I\"/Users/sami/Code/RaytracingOneWeekend copy/metal-cpp\" -std=gnu++20 -arch arm64 -o CMakeFiles/RaytracingOneWeekend.dir/main.cpp.o -c \"/Users/sami/Code/RaytracingOneWeekend copy/main.cpp\"",
+  "file": "/Users/sami/Code/RaytracingOneWeekend copy/main.cpp",
+  "output": "CMakeFiles/RaytracingOneWeekend.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/sami/Code/RaytracingOneWeekend copy/build",
+  "command": "/usr/bin/c++  -I\"/Users/sami/Code/RaytracingOneWeekend copy\" -I\"/Users/sami/Code/RaytracingOneWeekend copy/metal-cpp\" -std=gnu++20 -arch arm64 -o CMakeFiles/RaytracingOneWeekend.dir/MetalRenderer.cpp.o -c \"/Users/sami/Code/RaytracingOneWeekend copy/MetalRenderer.cpp\"",
+  "file": "/Users/sami/Code/RaytracingOneWeekend copy/MetalRenderer.cpp",
+  "output": "CMakeFiles/RaytracingOneWeekend.dir/MetalRenderer.cpp.o"
+}
+]
